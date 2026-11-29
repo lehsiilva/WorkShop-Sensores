@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import '../../services/location_permission_service.dart';
+import '../services/location_permition_service.dart';
 
 class PermissionPanel extends StatefulWidget {
   const PermissionPanel({
