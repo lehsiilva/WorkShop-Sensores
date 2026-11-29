@@ -5,8 +5,9 @@ enum LocationAccess {
   granted, 
   denied, 
   deniedForever, 
-  serviceDisabled, 
- 
+  serviceDisabled,
+}
+
 class LocationPermissionService {
   Future<LocationAccess> check() async {
     if (!await Geolocator.isLocationServiceEnabled()) {

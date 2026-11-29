@@ -1,11 +1,7 @@
 import 'package:flutter/material.dart';
-<<<<<<< HEAD
-import 'services/location_permition_service.dart';
-=======
 import 'screens/detail_screen.dart';
 import 'screens/home_screen.dart';
 import 'services/notification_service.dart';
->>>>>>> e41202178e9fcf9e6cdcada73a739d28aeaf8b0d
 
 final GlobalKey<NavigatorState> navigatorKey = GlobalKey<NavigatorState>();
 
